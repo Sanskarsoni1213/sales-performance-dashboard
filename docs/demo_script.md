@@ -6,7 +6,7 @@
 ---
 
 ## 0:00 – 0:45 | Introduction & Business Problem
-- **Say:** "Hi, I'm MY FULL NAME, a 2nd-year B.Tech student, and this is my end-to-end **Sales Performance Dashboard** built with **Python (pandas)**, **Oracle AI Database 26ai Free**, and **Power BI**."
+- **Say:** "Hi, I'm Sanskar soni, a 2nd-year B.Tech student, and this is my end-to-end **Sales Performance Dashboard** built with **Python (pandas)**, **Oracle AI Database 26ai Free**, and **Power BI**."
 - **Show:** `README.md` or `docs/problem_statement.md`.
 - **Say:** "We're analyzing 4 years of US retail transactions (`2014–2017`, `9,994` line items, `$2.30M` in sales). The challenge is that raw CSVs aren't clean or analytics-ready, and high sales don't always mean high profit—`1,871` rows actually lose money. My goal was to build a reproducible ETL, warehouse, reconciliation, and BI pipeline."
 
