@@ -1,3 +1,5 @@
+> Optional extended version (3 pages, live Oracle connection). Not used in the final build. See powerbi/quick_build.md.
+
 # Power BI Dashboard Layout Guide (`powerbi/dashboard_layout.md`)
 
 ## 1. Theme & Color Palette Suggestion

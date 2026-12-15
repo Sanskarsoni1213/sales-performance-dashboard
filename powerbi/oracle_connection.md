@@ -1,3 +1,5 @@
+> Optional extended version (3 pages, live Oracle connection). Not used in the final build. See powerbi/quick_build.md.
+
 # Connecting Power BI Desktop to Oracle (`localhost:1521/FREEPDB1`)
 
 ## 1. Install the 64-Bit Oracle Client (ODAC / ODP.NET)
