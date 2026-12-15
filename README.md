@@ -137,10 +137,10 @@ HCLproject/
 - **Seasonality:** **November** (`$352,461.07`) and **December** (`$325,293.50`) peak strongly, while **February** (`$59,751.25`) is the slowest month.
 - *(See [docs/insights_summary.md](docs/insights_summary.md) for all 7 insights and recommendations.)*
 
-## 8. Dashboard Screenshot
-> *Replace the placeholder below after building `powerbi/Sales_Performance_Dashboard.pbix` and saving your screenshot.*
+## 8. Dashboard Preview
+![Sales Performance Dashboard Preview](docs/screenshots/dashboard_preview.png)
 
-![Sales Performance Dashboard](docs/screenshots/dashboard.png)
+*Dashboard preview generated from the project data (layout follows `powerbi/quick_build.md`). The Power BI `.pbix` was not built.*
 
 ## 9. Limitations & Future Work
 - **Static historical snapshot:** Covers `2014–2017` US retail orders; no real-time streaming or automated daily refresh.
