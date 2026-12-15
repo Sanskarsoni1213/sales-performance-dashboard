@@ -1,0 +1,17 @@
+# Secrets & environment variables
+.env
+
+# Raw data (downloaded separately)
+data/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
